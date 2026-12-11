@@ -56,7 +56,13 @@
 <section id="recursos">
   <div class="features-head">
     <div><h2>Tudo o que um músico precisa, em um app</h2><p class="lead">A separação é só o começo: o Music Stems junta estúdio, professor e caixa de ferramentas.</p></div>
-    <div class="phone-alt"><div class="phone" aria-hidden="true"><div class="screen">
+    <div class="phone-alt">
+      <div class="carousel" id="carousel">
+        <div class="shot-phone"><div class="shot-screen" id="shotScreen"><img src="img/shots/mixer.png" alt="Mixer com as trilhas" onload="carouselInit()" onerror="this.remove();carouselInit()"><img src="img/shots/acordes.png" alt="Acordes e andamento" onload="carouselInit()" onerror="this.remove();carouselInit()"><img src="img/shots/transcricao.png" alt="Transcrição do baixo" onload="carouselInit()" onerror="this.remove();carouselInit()"><img src="img/shots/tocar-junto.png" alt="Tocar junto" onload="carouselInit()" onerror="this.remove();carouselInit()"><img src="img/shots/afinador.png" alt="Afinador" onload="carouselInit()" onerror="this.remove();carouselInit()"><img src="img/shots/biblioteca.png" alt="Biblioteca e repertórios" onload="carouselInit()" onerror="this.remove();carouselInit()"></div></div>
+        <div class="shot-caption" id="shotCaption"></div>
+        <div class="shot-dots" id="shotDots"></div>
+      </div>
+      <div class="mock-fallback"><div class="phone" aria-hidden="true"><div class="screen">
   <div class="cards">
     <div class="glass card-mini"><small>Andamento</small><div class="bpm">72<span>BPM</span></div>
       <div class="beats"><i></i><i></i><i></i><i></i></div></div>
@@ -66,13 +72,9 @@
   <div class="track glass" style="--c:var(--drums)"><span class="dot"></span><span class="name">Bateria</span><span class="wave"><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i></span><span class="ms"><b>M</b><b>S</b></span></div><div class="track glass" style="--c:var(--bass)"><span class="dot"></span><span class="name">Baixo</span><span class="wave"><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i></span><span class="ms"><b>M</b><b>S</b></span></div><div class="track glass" style="--c:var(--vocals)"><span class="dot"></span><span class="name">Voz</span><span class="wave"><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i></span><span class="ms"><b>M</b><b>S</b></span></div><div class="track glass" style="--c:var(--guitar)"><span class="dot"></span><span class="name">Guitarra</span><span class="wave"><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i></span><span class="ms"><b>M</b><b>S</b></span></div><div class="track glass muted-track" style="--c:var(--piano)"><span class="dot"></span><span class="name">Piano</span><span class="wave"><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i></span><span class="ms"><b>M</b><b>S</b></span></div><div class="track glass" style="--c:var(--other)"><span class="dot"></span><span class="name">Outros</span><span class="wave"><i style="animation-delay:-0.3s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-1.2s"></i><i style="animation-delay:-1.5s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-1.1s"></i><i style="animation-delay:-1.4s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-1.3s"></i><i style="animation-delay:-0.0s"></i></span><span class="ms"><b>M</b><b>S</b></span></div>
   <div class="glass player"><span class="play"></span><span class="bar"></span><small class="muted">1:24</small></div>
 </div></div></div>
+    </div>
   </div>
   <div class="grid"><div class="feature" style="--c:var(--drums)"><div class="icon">🥁</div><h3>Separação em 6 trilhas</h3><p>Bateria, baixo, voz, guitarra, piano e outros — ou só voz e instrumental, para karaokê. Feita por inteligência artificial, no próprio celular.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">🎚️</div><h3>Mixer de verdade</h3><p>Volume até 150%, mudo e solo, panorâmico, equalizador, reverb e delay em cada trilha. Deite o celular e vira uma mesa de som.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🎼</div><h3>Andamento e acordes</h3><p>BPM e cifra completa acompanhando a música. Troque o tom, use capotraste e mude a velocidade sem desafinar.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">🔁</div><h3>Partes e loop</h3><p>Intro, verso, refrão e ponte identificados sozinhos, loop A-B para estudar um trecho, contagem antes de tocar e voz guia anunciando a próxima parte.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎹</div><h3>Transcrição</h3><p>Tablatura do baixo, melodia da voz (notas, violão, teclado ou partitura), notas do piano caindo no teclado e a bateria acendendo peça por peça. Envie em MIDI.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">🎤</div><h3>Tocar junto e gravar</h3><p>O app ouve você tocando ou cantando e mostra acertos, tempo e afinação. Grave suas tomadas por cima da música.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">👥</div><h3>Banda e repertório</h3><p>Monte o repertório do ensaio e envie as músicas já separadas para a banda, com acordes, partes e ajustes. Quem recebe abre na hora.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🛠️</div><h3>Ferramentas</h3><p>Afinador automático (violão, baixo, ukulele e afinações alternativas), metrônomo, decibelímetro e dicionário de acordes com diagramas e som.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">📚</div><h3>Aprender e praticar</h3><p>Escalas e arpejos no braço e no teclado, levadas, rudimentos e viradas de bateria, e treinos com avaliação pelo microfone.</p></div><div class="feature" style="--c:var(--drums)"><div class="icon">📥</div><h3>Importe de onde quiser</h3><p>Arquivos do celular, WhatsApp e &quot;Compartilhar&quot; de outros apps ou link do Google Drive, Dropbox e OneDrive. MP3, WAV, M4A, FLAC, OGG e vídeos.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">💾</div><h3>Exporte e compartilhe</h3><p>Uma trilha, todas ou a sua mixagem (ex.: a música sem a bateria), em WAV, MP3, M4A ou FLAC, com a velocidade e o tom escolhidos.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎨</div><h3>Dois visuais</h3><p>Estúdio, escuro e moderno, ou Vintage, com metal escovado, madeira e faders de mesa de som.</p></div></div>
-</section>
-
-<section id="shots">
-  <div class="center"><h2>Veja por dentro</h2></div>
-  <div class="shots"><figure><img src="img/shots/mixer.png" alt="Mixer com as trilhas" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Mixer com as trilhas</figcaption></figure><figure><img src="img/shots/acordes.png" alt="Acordes e andamento" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Acordes e andamento</figcaption></figure><figure><img src="img/shots/transcricao.png" alt="Transcrição do baixo" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Transcrição do baixo</figcaption></figure><figure><img src="img/shots/tocar-junto.png" alt="Tocar junto" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Tocar junto</figcaption></figure><figure><img src="img/shots/afinador.png" alt="Afinador" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Afinador</figcaption></figure><figure><img src="img/shots/biblioteca.png" alt="Biblioteca e repertórios" loading="lazy" onerror="this.parentElement.remove();shotsCheck()"><figcaption>Biblioteca e repertórios</figcaption></figure></div>
 </section>
 
 <section id="privacidade">
@@ -108,15 +110,53 @@
   <span class="legal">Google Play e o logotipo do Google Play são marcas comerciais da Google LLC.</span>
 </footer>
 <script>
-function shotsCheck() {
-  var s = document.getElementById('shots');
-  if (s && !s.querySelector('figure')) s.remove();
+var carousel = { timer: null, index: 0, ready: false };
+function carouselShow(i) {
+  var imgs = document.querySelectorAll('#shotScreen img.ok');
+  if (!imgs.length) return;
+  carousel.index = (i + imgs.length) % imgs.length;
+  imgs.forEach(function (im, k) { im.classList.toggle('on', k === carousel.index); });
+  document.querySelectorAll('#shotDots button').forEach(function (b, k) { b.classList.toggle('on', k === carousel.index); });
+  document.getElementById('shotCaption').textContent = imgs[carousel.index].alt;
+}
+function carouselRestart() {
+  clearInterval(carousel.timer);
+  carousel.timer = setInterval(function () { carouselShow(carousel.index + 1); }, 3800);
+}
+function carouselInit() {
+  var screen = document.getElementById('shotScreen');
+  if (!screen) return;
+  var all = screen.querySelectorAll('img');
+  for (var k = 0; k < all.length; k++) if (!all[k].complete) return;
+  var ok = [];
+  all.forEach(function (im) { if (im.naturalWidth > 0) { im.classList.add('ok'); ok.push(im); } });
+  var box = document.getElementById('carousel');
+  if (!ok.length) { box.parentElement.classList.add('no-shots'); return; }
+  if (carousel.ready) return;
+  carousel.ready = true;
+  box.parentElement.classList.add('has-shots');
+  var dots = document.getElementById('shotDots');
+  ok.forEach(function (im, k) {
+    var b = document.createElement('button');
+    b.setAttribute('aria-label', im.alt);
+    b.onclick = function () { carouselShow(k); carouselRestart(); };
+    dots.appendChild(b);
+  });
+  var x0 = null;
+  screen.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  screen.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { carouselShow(carousel.index + (dx < 0 ? 1 : -1)); carouselRestart(); }
+  });
+  carouselShow(0);
+  carouselRestart();
 }
 function peopleCheck() {
   var s = document.getElementById('people');
   if (s && !s.querySelector('figure')) s.remove();
 }
-window.addEventListener('load', function () { shotsCheck(); peopleCheck(); });
+window.addEventListener('load', function () { carouselInit(); peopleCheck(); });
 </script>
 </body>
 </html>

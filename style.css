@@ -305,10 +305,31 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
 .feature ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
 
 /* ---------------------------------------------------------------- capturas */
-.shots { display: flex; gap: 16px; overflow-x: auto; padding: 24px 4px 12px; scroll-snap-type: x mandatory; }
-.shots figure { margin: 0; flex: 0 0 220px; scroll-snap-align: start; }
-.shots img { width: 220px; border-radius: 22px; border: 1px solid var(--line); display: block; }
-.shots figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 8px; text-align: center; }
+/* Carrossel de capturas do app dentro de um celular; sem capturas, fica a animação do mixer. */
+.carousel { display: none; }
+.has-shots .carousel { display: block; }
+.has-shots .mock-fallback { display: none; }
+.shot-phone {
+  width: min(300px, 100%);
+  margin: 0 auto;
+  border-radius: 40px;
+  padding: 10px;
+  background: linear-gradient(160deg, #2a2d38, #12141b);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.shot-screen { position: relative; aspect-ratio: 9 / 19.5; border-radius: 30px; overflow: hidden; background: #0d0f15; }
+.shot-screen img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top;
+  opacity: 0; transition: opacity 0.7s ease;
+}
+.shot-screen img.on { opacity: 1; }
+.shot-caption { text-align: center; color: var(--muted); font-size: 0.95rem; margin-top: 16px; min-height: 1.4em; }
+.shot-dots { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
+.shot-dots button {
+  width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; cursor: pointer;
+  background: rgba(255, 255, 255, 0.25); transition: width 0.3s, background 0.3s;
+}
+.shot-dots button.on { width: 22px; background: var(--accent); }
 
 /* ---------------------------------------------------------------- privacidade e gratuito */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }

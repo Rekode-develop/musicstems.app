@@ -77,6 +77,7 @@
   <div class="grid"><div class="feature" style="--c:var(--drums)"><div class="icon">🥁</div><h3>Separación en 6 pistas</h3><p>Batería, bajo, voz, guitarra, piano y otros — o solo voz e instrumental, para karaoke. Hecha con inteligencia artificial, en tu propio celular.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">🎚️</div><h3>Un mezclador de verdad</h3><p>Volumen hasta 150%, silencio y solo, paneo, ecualizador, reverb y delay en cada pista. Gira el celular y se convierte en una consola de mezcla.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🎼</div><h3>Tempo y acordes</h3><p>BPM y cifrado completo siguiendo la canción. Cambia el tono, usa cejilla y cambia la velocidad sin desafinar.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">🔁</div><h3>Secciones y loop</h3><p>Intro, estrofa, coro y puente detectados automáticamente, loop A-B para estudiar un pasaje, cuenta antes de tocar y voz guía anunciando la próxima sección.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎹</div><h3>Transcripción</h3><p>Tablatura del bajo, melodía de la voz (notas, guitarra, teclado o partitura), notas del piano cayendo sobre el teclado y la batería iluminándose pieza por pieza. Exporta en MIDI.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">🎤</div><h3>Tocar junto y grabar</h3><p>La app te escucha tocar o cantar y muestra aciertos, tiempo y afinación. Graba tus tomas sobre la canción.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">👥</div><h3>Banda y repertorio</h3><p>Arma el repertorio del ensayo y envía las canciones ya separadas a tu banda, con acordes, secciones y ajustes. Quien las recibe las abre al instante.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🛠️</div><h3>Herramientas</h3><p>Afinador automático (guitarra, bajo, ukelele y afinaciones alternativas), metrónomo, sonómetro y diccionario de acordes con diagramas y sonido.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">📚</div><h3>Aprender y practicar</h3><p>Escalas y arpegios en el mástil y en el teclado, ritmos, rudimentos y fills de batería, y entrenamientos evaluados por el micrófono.</p></div><div class="feature" style="--c:var(--drums)"><div class="icon">📥</div><h3>Importa desde donde quieras</h3><p>Archivos del celular, WhatsApp y el menú Compartir de otras apps, o un enlace de Google Drive, Dropbox u OneDrive. MP3, WAV, M4A, FLAC, OGG y videos.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">💾</div><h3>Exporta y comparte</h3><p>Una pista, todas o tu propia mezcla (p. ej., la canción sin batería), en WAV, MP3, M4A o FLAC, con la velocidad y el tono que elegiste.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎨</div><h3>Dos estilos</h3><p>Estudio, oscuro y moderno, o Vintage, con metal cepillado, madera y faders de consola.</p></div></div>
 </section>
 
+
 <section id="afinador">
   <div class="spotlight">
     <div class="spot-text">
@@ -124,6 +125,14 @@
   <span class="legal">Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</span>
 </footer>
 <script>
+function playVideo(b) {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  b.replaceWith(f);
+}
 var carousel = { timer: null, index: 0, ready: false };
 function carouselShow(i) {
   var imgs = document.querySelectorAll('#shotScreen img.ok');

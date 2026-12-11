@@ -77,6 +77,7 @@
   <div class="grid"><div class="feature" style="--c:var(--drums)"><div class="icon">🥁</div><h3>6-track separation</h3><p>Drums, bass, vocals, guitar, piano and other — or just vocals and instrumental for karaoke. Done by artificial intelligence, right on your phone.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">🎚️</div><h3>A real mixer</h3><p>Volume up to 150%, mute and solo, pan, EQ, reverb and delay on every track. Turn your phone sideways for a mixing console.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🎼</div><h3>Tempo and chords</h3><p>BPM and full chord names following the song. Change the key, use a capo and change the speed without changing the pitch.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">🔁</div><h3>Sections and loop</h3><p>Intro, verse, chorus and bridge detected automatically, A-B loop to practice a passage, count-in and a guide voice announcing the next section.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎹</div><h3>Transcription</h3><p>Bass tab, vocal melody (notes, guitar, keyboard or sheet music), piano notes falling onto the keyboard and the drum kit lighting up piece by piece. Export as MIDI.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">🎤</div><h3>Play along and record</h3><p>The app listens while you play or sing and shows hits, timing and pitch. Record your takes over the song.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">👥</div><h3>Band and setlists</h3><p>Build the rehearsal setlist and send the separated songs to your band, with chords, sections and settings. They open it right away.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🛠️</div><h3>Tools</h3><p>Automatic tuner (guitar, bass, ukulele and alternate tunings), metronome, sound level meter and a chord dictionary with diagrams and sound.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">📚</div><h3>Learn and practice</h3><p>Scales and arpeggios on the fretboard and keyboard, drum grooves, rudiments and fills, and workouts scored through the microphone.</p></div><div class="feature" style="--c:var(--drums)"><div class="icon">📥</div><h3>Import from anywhere</h3><p>Files on your phone, WhatsApp and other apps&#x27; Share menu, or a Google Drive, Dropbox or OneDrive link. MP3, WAV, M4A, FLAC, OGG and videos.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">💾</div><h3>Export and share</h3><p>One track, all of them or your own mix (e.g. the song without drums), as WAV, MP3, M4A or FLAC, at the speed and key you chose.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎨</div><h3>Two looks</h3><p>Studio, dark and modern, or Vintage, with brushed metal, wood and console faders.</p></div></div>
 </section>
 
+
 <section id="afinador">
   <div class="spotlight">
     <div class="spot-text">
@@ -124,6 +125,14 @@
   <span class="legal">Google Play and the Google Play logo are trademarks of Google LLC.</span>
 </footer>
 <script>
+function playVideo(b) {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  b.replaceWith(f);
+}
 var carousel = { timer: null, index: 0, ready: false };
 function carouselShow(i) {
   var imgs = document.querySelectorAll('#shotScreen img.ok');

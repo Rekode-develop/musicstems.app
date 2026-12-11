@@ -44,6 +44,11 @@
 </div></div>
 </section>
 
+<section id="people">
+  <div class="center"><h2>Hecho para quienes hacen música</h2></div>
+  <div class="people"><figure class="person"><img src="img/people/estudar.jpg" alt="Estudia cada instrumento" loading="lazy" onerror="this.parentElement.remove();peopleCheck()"><figcaption><b>Estudia cada instrumento</b><span>Aísla el bajo, la guitarra o la batería y aprende nota por nota.</span></figcaption></figure><figure class="person"><img src="img/people/tocar-junto.jpg" alt="Toca junto y recibe evaluación" loading="lazy" onerror="this.parentElement.remove();peopleCheck()"><figcaption><b>Toca junto y recibe evaluación</b><span>La app te escucha y muestra si acertaste el tiempo y la afinación.</span></figcaption></figure><figure class="person"><img src="img/people/cantar.jpg" alt="Canta encima" loading="lazy" onerror="this.parentElement.remove();peopleCheck()"><figcaption><b>Canta encima</b><span>Baja la voz original o deja solo el instrumental y canta.</span></figcaption></figure><figure class="person"><img src="img/people/banda.jpg" alt="Ensaya con tu banda" loading="lazy" onerror="this.parentElement.remove();peopleCheck()"><figcaption><b>Ensaya con tu banda</b><span>Arma el repertorio y envía las canciones separadas a todos.</span></figcaption></figure></div>
+</section>
+
 <section id="funciones">
   <div class="center"><h2>Todo lo que un músico necesita, en una app</h2><p class="lead">Separar es solo el comienzo: Music Stems reúne estudio, profesor y caja de herramientas.</p></div>
   <div class="grid"><div class="feature" style="--c:var(--drums)"><div class="icon">🥁</div><h3>Separación en 6 pistas</h3><p>Batería, bajo, voz, guitarra, piano y otros — o solo voz e instrumental, para karaoke. Hecha con inteligencia artificial, en tu propio celular.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">🎚️</div><h3>Un mezclador de verdad</h3><p>Volumen hasta 150%, silencio y solo, paneo, ecualizador, reverb y delay en cada pista. Gira el celular y se convierte en una consola de mezcla.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🎼</div><h3>Tempo y acordes</h3><p>BPM y cifrado completo siguiendo la canción. Cambia el tono, usa cejilla y cambia la velocidad sin desafinar.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">🔁</div><h3>Secciones y loop</h3><p>Intro, estrofa, coro y puente detectados automáticamente, loop A-B para estudiar un pasaje, cuenta antes de tocar y voz guía anunciando la próxima sección.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎹</div><h3>Transcripción</h3><p>Tablatura del bajo, melodía de la voz (notas, guitarra, teclado o partitura), notas del piano cayendo sobre el teclado y la batería iluminándose pieza por pieza. Exporta en MIDI.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">🎤</div><h3>Tocar junto y grabar</h3><p>La app te escucha tocar o cantar y muestra aciertos, tiempo y afinación. Graba tus tomas sobre la canción.</p></div><div class="feature" style="--c:var(--bass)"><div class="icon">👥</div><h3>Banda y repertorio</h3><p>Arma el repertorio del ensayo y envía las canciones ya separadas a tu banda, con acordes, secciones y ajustes. Quien las recibe las abre al instante.</p></div><div class="feature" style="--c:var(--guitar)"><div class="icon">🛠️</div><h3>Herramientas</h3><p>Afinador automático (guitarra, bajo, ukelele y afinaciones alternativas), metrónomo, sonómetro y diccionario de acordes con diagramas y sonido.</p></div><div class="feature" style="--c:var(--other)"><div class="icon">📚</div><h3>Aprender y practicar</h3><p>Escalas y arpegios en el mástil y en el teclado, ritmos, rudimentos y fills de batería, y entrenamientos evaluados por el micrófono.</p></div><div class="feature" style="--c:var(--drums)"><div class="icon">📥</div><h3>Importa desde donde quieras</h3><p>Archivos del celular, WhatsApp y el menú Compartir de otras apps, o un enlace de Google Drive, Dropbox u OneDrive. MP3, WAV, M4A, FLAC, OGG y videos.</p></div><div class="feature" style="--c:var(--vocals)"><div class="icon">💾</div><h3>Exporta y comparte</h3><p>Una pista, todas o tu propia mezcla (p. ej., la canción sin batería), en WAV, MP3, M4A o FLAC, con la velocidad y el tono que elegiste.</p></div><div class="feature" style="--c:var(--piano)"><div class="icon">🎨</div><h3>Dos estilos</h3><p>Estudio, oscuro y moderno, o Vintage, con metal cepillado, madera y faders de consola.</p></div></div>
@@ -91,7 +96,11 @@ function shotsCheck() {
   var s = document.getElementById('shots');
   if (s && !s.querySelector('figure')) s.remove();
 }
-window.addEventListener('load', shotsCheck);
+function peopleCheck() {
+  var s = document.getElementById('people');
+  if (s && !s.querySelector('figure')) s.remove();
+}
+window.addEventListener('load', function () { shotsCheck(); peopleCheck(); });
 </script>
 </body>
 </html>

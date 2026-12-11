@@ -331,6 +331,31 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
 }
 .shot-dots button.on { width: 22px; background: var(--accent); }
 
+/* ---------------------------------------------------------------- destaque do afinador */
+.spotlight {
+  display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center;
+  padding: 40px; border-radius: 28px; border: 1px solid rgba(245, 194, 122, 0.3);
+  background: radial-gradient(circle at 85% 30%, rgba(163, 214, 166, 0.14), transparent 55%),
+              linear-gradient(160deg, rgba(245, 194, 122, 0.1), rgba(255, 255, 255, 0.02));
+}
+.spot-tag {
+  display: inline-block; padding: 5px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+  color: var(--accent); border: 1px solid rgba(245, 194, 122, 0.45); background: rgba(245, 194, 122, 0.08);
+}
+.spot-text h2 { margin-top: 14px; }
+.spot-list { list-style: none; padding: 0; margin: 20px 0 0; }
+.spot-list li { position: relative; padding-left: 30px; margin-bottom: 12px; }
+.spot-list li::before {
+  content: "✓"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 0.75rem; font-weight: 700;
+  color: #0b0d13; background: #a3d6a6;
+}
+.spot-phone .shot-phone { width: min(260px, 100%); }
+@media (max-width: 900px) {
+  .spotlight { grid-template-columns: 1fr; padding: 28px 20px; gap: 28px; text-align: center; }
+  .spot-list { text-align: left; }
+}
+
 /* ---------------------------------------------------------------- privacidade e gratuito */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }

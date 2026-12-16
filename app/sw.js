@@ -2,10 +2,10 @@
 // 1) Acrescenta os cabeçalhos de isolamento (COOP/COEP) que o GitHub Pages não manda: sem eles o WebAssembly
 //    com várias threads não funciona. 2) Guarda o app para funcionar sem internet: a "casca" (página, código,
 //    estilos, ícones) na instalação e o resto (modelos, ONNX Runtime, dados) na 1ª vez que é usado.
-const VERSION = "0.1.0-mxqi7xh1";
-const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-DYDZPcjV.js","assets/export.worker-6MMLocRr.js","assets/index-BFkPTrNi.css","assets/job.worker-Y7JJ41kw.js","assets/mixer.worklet-_SDX4xPj.js","assets/notes.worker-BIdeBGxD.js"];
+const VERSION = "0.1.0-mxqr2g6l";
+const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-Bn5YgEvO.js","assets/export.worker-6MMLocRr.js","assets/index-gZXA37kn.css","assets/job.worker-BS01NVhm.js","assets/mixer.worklet-_SDX4xPj.js","assets/notes.worker-BIdeBGxD.js"];
 const SHELL_CACHE = `ms-shell-${VERSION}`;
-const FILES_CACHE = "ms-files-6d55267dce";
+const FILES_CACHE = "ms-files-0960053033";
 const SCOPE = self.registration.scope; // termina em /app/
 
 self.addEventListener("install", (e) => {
@@ -47,7 +47,7 @@ self.addEventListener("fetch", (e) => {
   if (req.headers.has("range")) return; // pedidos parciais vão direto para a rede
   // O modelo de separação tem o próprio cache, trocado pela versão (engine/model.js): aqui ele passaria
   // a cópia antiga adiante depois de uma atualização (e ocuparia o espaço duas vezes).
-  if (req.url.includes("/models/htdemucs_6s.")) return;
+  if (req.url.includes("/models/htdemucs_6s.") || req.url.includes("/models/drumsep.")) return;
   if (req.mode === "navigate") {
     // página: rede primeiro (versão nova), cópia guardada sem internet
     e.respondWith((async () => {

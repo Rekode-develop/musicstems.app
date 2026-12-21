@@ -165,8 +165,6 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
   line-height: 1.15;
   text-align: left;
 }
-a.store-btn.live { opacity: 1; text-decoration: none; transition: border-color 0.15s, transform 0.15s; }
-a.store-btn.live:hover { border-color: #f5c27a; transform: translateY(-1px); }
 .store-btn small { display: block; font-size: 0.66rem; letter-spacing: 0.02em; }
 .store-btn b { display: block; font-size: 1.05rem; font-weight: 600; }
 

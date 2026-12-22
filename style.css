@@ -64,6 +64,29 @@ header.top nav a:hover { color: var(--text); }
 header.top .langs { display: inline-flex; border: 1px solid rgba(245, 194, 122, 0.4); border-radius: 99px; overflow: hidden; }
 header.top nav a.lang { color: var(--accent); padding: 0 10px; font-size: 0.85rem; font-weight: 600; }
 header.top nav a.lang.current { background: var(--accent); color: var(--on-accent); }
+header.top .top-start {
+  flex: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f8d295 0%, #e9a94f 100%);
+  color: #1a1208;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(245, 194, 122, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+header.top .brand { white-space: nowrap; }
+.h1-sub { display: inline-block; margin-top: 10px; font-size: 0.6em; line-height: 1.2; }
+@media (max-width: 600px) {
+  header.top { gap: 8px; }
+  header.top .top-start { padding: 7px 12px; font-size: 0.85rem; }
+}
+@media (max-width: 420px) {
+  header.top .brand { font-size: 0; gap: 0; }
+}
+header.top .top-start:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(245, 194, 122, 0.38); }
 
 main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 section { padding: 56px 0; }

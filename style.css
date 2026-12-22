@@ -170,13 +170,23 @@ a.store-btn.live:hover { border-color: #f5c27a; transform: translateY(-1px); }
 .store-btn small { display: block; font-size: 0.66rem; letter-spacing: 0.02em; }
 .store-btn b { display: block; font-size: 1.05rem; font-weight: 600; }
 /* Botão principal: abre o app web; as lojas ficam embaixo. */
-.get { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+/* Mesma largura das duas lojas embaixo (a grade mede pela fileira das lojas). */
+.get { display: inline-grid; justify-items: stretch; gap: 12px; vertical-align: top; }
+.get .stores { flex-wrap: nowrap; }
+.get .badge img { margin: -8px 0 0; }
+.get .store-btn { white-space: nowrap; }
+@media (max-width: 380px) {
+  .get .badge img { height: 54px; margin-top: -6px; }
+  .get .store-btn { height: 42px; padding: 0 10px 0 8px; }
+  .get .store-btn b { font-size: 0.95rem; }
+}
 .start-btn {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 28px 14px 18px;
-  border-radius: 14px;
+  justify-content: center;
+  gap: 10px;
+  padding: 7px 18px;
+  border-radius: 10px;
   background: linear-gradient(135deg, #f8d295 0%, #e9a94f 100%);
   color: #1a1208;
   text-decoration: none;
@@ -186,8 +196,9 @@ a.store-btn.live:hover { border-color: #f5c27a; transform: translateY(-1px); }
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .start-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 38px rgba(245, 194, 122, 0.4); }
-.start-btn b { display: block; font-size: 1.35rem; font-weight: 700; }
-.start-btn small { display: block; font-size: 0.85rem; opacity: 0.78; }
+.start-btn svg { width: 24px; height: 24px; flex: none; }
+.start-btn b { display: block; font-size: 1.1rem; font-weight: 700; }
+.start-btn small { display: block; font-size: 0.74rem; opacity: 0.78; }
 
 /* ---------------------------------------------------------------- celular (ilustração do mixer) */
 .phone {
@@ -420,7 +431,7 @@ details p { margin: 10px 0 0; color: var(--muted); }
 /* ---------------------------------------------------------------- final */
 .cta { text-align: center; padding: 64px 20px; }
 .cta .stores { justify-content: center; }
-.cta .get { align-items: center; margin-top: 18px; }
+.cta .get { margin-top: 18px; }
 footer {
   border-top: 1px solid var(--line);
   max-width: 1120px;
@@ -449,7 +460,6 @@ footer .legal { flex-basis: 100%; font-size: 0.8rem; }
   .hero .lead { margin-left: auto; margin-right: auto; }
   .pills { justify-content: center; }
   .stores { justify-content: center; }
-  .get { align-items: center; }
   .grid { grid-template-columns: 1fr 1fr; }
   .people { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 1fr; }
@@ -459,6 +469,7 @@ footer .legal { flex-basis: 100%; font-size: 0.8rem; }
   .people { gap: 10px; }
   header.top nav a:not(.lang) { display: none; }
   .stores { flex-direction: column; align-items: center; }
+  .get .stores { flex-direction: row; align-items: flex-start; gap: 10px; }
   section { padding: 40px 0; }
 }
 @media (prefers-reduced-motion: reduce) {

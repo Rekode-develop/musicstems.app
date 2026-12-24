@@ -498,3 +498,14 @@ footer .legal { flex-basis: 100%; font-size: 0.8rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }
 }
+
+/* ---------------------------------------------------------------- páginas por recurso */
+.landing header.top { max-width: 1120px; margin: 0 auto; }
+.landing .spotlight h1 { margin: 14px 0 0; font-size: clamp(1.9rem, 4.2vw, 3rem); line-height: 1.12; }
+.landing .spotlight .get { margin-top: 22px; }
+.steps { margin: 14px 0 0; padding-left: 22px; }
+.steps li { margin-bottom: 10px; padding-left: 4px; }
+.steps li::marker { color: var(--accent); font-weight: 700; }
+.more-links { margin-top: 22px; text-align: center; color: var(--muted); }
+.more-links a { color: var(--accent); }
+@media (max-width: 900px) { .landing .spotlight .stores { justify-content: center; } .landing .spotlight .get { align-items: center; } }

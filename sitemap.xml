@@ -19,6 +19,42 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/es.html"/>
   </url>
   <url>
+    <loc>https://musicstems.app/guitarra-solo-e-base.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/guitarra-solo-e-base.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/lead-and-rhythm-guitar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/guitarra-solista-y-ritmica.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/lead-and-rhythm-guitar.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/guitarra-solo-e-base.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/lead-and-rhythm-guitar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/guitarra-solista-y-ritmica.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guitarra-solista-y-ritmica.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/guitarra-solo-e-base.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/lead-and-rhythm-guitar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/guitarra-solista-y-ritmica.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/bateria-por-peca.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/bateria-por-peca.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/drum-separation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/bateria-por-pieza.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/drum-separation.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/bateria-por-peca.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/drum-separation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/bateria-por-pieza.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/bateria-por-pieza.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/bateria-por-peca.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/drum-separation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/bateria-por-pieza.html"/>
+  </url>
+  <url>
     <loc>https://musicstems.app/privacidade.html</loc>
   </url>
 </urlset>

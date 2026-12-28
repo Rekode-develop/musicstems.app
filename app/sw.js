@@ -2,10 +2,10 @@
 // 1) Acrescenta os cabeçalhos de isolamento (COOP/COEP) que o GitHub Pages não manda: sem eles o WebAssembly
 //    com várias threads não funciona. 2) Guarda o app para funcionar sem internet: a "casca" (página, código,
 //    estilos, ícones) na instalação e o resto (modelos, ONNX Runtime, dados) na 1ª vez que é usado.
-const VERSION = "0.1.0-my6qth2v";
-const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-iNTPpQTb.js","assets/export.worker-BSMHf9g7.js","assets/flac.worker-DMlsBdq7.js","assets/index-D0z9fym7.css","assets/job.worker-COp0grTj.js","assets/mixer.worklet-DIaMkpqS.js","assets/notes.worker-C9Vrvn9i.js"];
+const VERSION = "0.1.0-my7fov2x";
+const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-xCvX-GfH.js","assets/export.worker-Cc_w4QzM.js","assets/flac.worker-Ckr6MZVn.js","assets/index-D0z9fym7.css","assets/job.worker-BUv81URU.js","assets/mixer.worklet-OdhRlDyA.js","assets/notes.worker-BcGFLXTI.js"];
 const SHELL_CACHE = `ms-shell-${VERSION}`;
-const FILES_CACHE = "ms-files-c1a4342cd1";
+const FILES_CACHE = "ms-files-0e78f9b16c";
 const SCOPE = self.registration.scope; // termina em /app/
 
 self.addEventListener("install", (e) => {

@@ -55,6 +55,81 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/bateria-por-pieza.html"/>
   </url>
   <url>
+    <loc>https://musicstems.app/sobre.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/acerca.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/acerca.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/acerca.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/acerca.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/contato.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/contacto.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/contacto.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/contacto.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/termos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/termos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/terminos.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/termos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/terminos.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/terminos.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://musicstems.app/termos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://musicstems.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://musicstems.app/terminos.html"/>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guias.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-separar-voz-e-instrumentos.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-vs-para-banda.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-estudar-com-metronomo.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-capotraste-e-tom.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-afinar-violao-guitarra.html</loc>
+  </url>
+  <url>
+    <loc>https://musicstems.app/guia-tirar-musica-de-ouvido.html</loc>
+  </url>
+  <url>
     <loc>https://musicstems.app/privacidade.html</loc>
   </url>
 </urlset>

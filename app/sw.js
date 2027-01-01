@@ -2,10 +2,10 @@
 // 1) Acrescenta os cabeçalhos de isolamento (COOP/COEP) que o GitHub Pages não manda: sem eles o WebAssembly
 //    com várias threads não funciona. 2) Guarda o app para funcionar sem internet: a "casca" (página, código,
 //    estilos, ícones) na instalação e o resto (modelos, ONNX Runtime, dados) na 1ª vez que é usado.
-const VERSION = "0.1.0-myadfn9m";
-const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-CwEhXeWN.js","assets/export.worker-kYeUidLT.js","assets/flac.worker-BlTxn_lT.js","assets/index-DkEbNDcN.css","assets/job.worker-5aQWvsYQ.js","assets/mixer.worklet-CSbRi-yE.js","assets/notes.worker-DBMUoeaN.js"];
+const VERSION = "0.1.0-myc8ynxi";
+const SHELL = ["index.html","manifest.webmanifest","icon.png","icon-192.png","icon-512.png","assets/index-DDHligCC.js","assets/export.worker-ByFzmRcn.js","assets/flac.worker-DjmLY8vt.js","assets/index-DkEbNDcN.css","assets/job.worker-BbaykbqD.js","assets/mixer.worklet-BVtyctXs.js","assets/notes.worker-C8N0Youi.js"];
 const SHELL_CACHE = `ms-shell-${VERSION}`;
-const FILES_CACHE = "ms-files-9687cddd6a";
+const FILES_CACHE = "ms-files-fbf0130a8f";
 const SCOPE = self.registration.scope; // termina em /app/
 
 self.addEventListener("install", (e) => {
@@ -55,7 +55,7 @@ self.addEventListener("fetch", (e) => {
   if (req.headers.has("range")) return; // pedidos parciais vão direto para a rede
   // O modelo de separação tem o próprio cache, trocado pela versão (engine/model.js): aqui ele passaria
   // a cópia antiga adiante depois de uma atualização (e ocuparia o espaço duas vezes).
-  if (req.url.includes("/models/htdemucs_6s.") || req.url.includes("/models/drumsep.") || req.url.includes("/models/guitar_split")) return;
+  if (req.url.includes("/models/htdemucs_6s.") || req.url.includes("/models/drumsep.") || req.url.includes("/models/guitar_split") || req.url.includes("/models/guitar_tab")) return;
   if (req.mode === "navigate") {
     // página: rede primeiro (versão nova), cópia guardada sem internet
     e.respondWith((async () => {
